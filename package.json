@@ -1,0 +1,10 @@
+{
+  "name": "kombee-product",
+  "version": "1.0.0",
+  "description": "Kombee homepage replica with Products navigation for Sqalible, DeskMerit, and SetBenchmark",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
